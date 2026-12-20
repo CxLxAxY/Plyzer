@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plyzer</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- Animation Speed Settings -->
+    <string name="settings_piece_animation">Piece Animation Speed</string>
+    <string name="anim_speed_off">Off (Instant)</string>
+    <string name="anim_speed_fast">Fast (0.6x)</string>
+    <string name="anim_speed_normal">Normal (1.0x)</string>
+    <string name="anim_speed_slow">Slow (1.5x)</string>
+
+    <!-- Move Label Names -->
+    <string name="label_book">Book</string>
+    <string name="label_brilliant">Brilliant</string>
+    <string name="label_great">Great Move</string>
+    <string name="label_tricky">Tricky</string>
+    <string name="label_best">Best Move</string>
+    <string name="label_excellent">Excellent</string>
+    <string name="label_good">Good</string>
+    <string name="label_inaccuracy">Inaccuracy</string>
+    <string name="label_mistake">Mistake</string>
+    <string name="label_blunder">Blunder</string>
+    <string name="label_miss">Miss</string>
+
+    <!-- Navigation & Menu Actions -->
+    <string name="action_undo">Undo Move</string>
+    <string name="action_flip">Flip Board</string>
+    <string name="action_new_game">New Game</string>
+    <string name="action_copy_fen">Copy FEN</string>
+    <string name="action_copy_pgn">Copy PGN</string>
+    <string name="action_paste_fen">Paste FEN</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_show_better_move">Show Better Move</string>
+
+    <!-- Dialogs & Notifications -->
+    <string name="fen_copied">FEN copied to clipboard!</string>
+    <string name="pgn_copied">PGN copied to clipboard!</string>
+    <string name="fen_pasted_success">FEN position loaded successfully.</string>
+    <string name="fen_invalid_format">Invalid FEN format.</string>
+    <string name="new_game_started">New game started.</string>
+    <string name="engine_error_title">Stockfish Engine Error</string>
+    <string name="retry_engine">Retry Engine</string>
+    <string name="promotion_dialog_title">Select Promotion Piece</string>
+    <string name="paste_fen_dialog_title">Paste FEN Position</string>
+    <string name="paste_fen_hint">Enter 6-field FEN string…</string>
+    <string name="cancel">Cancel</string>
+    <string name="paste">Paste</string>
+    <string name="restart_dialog_title">Restart Required</string>
+    <string name="restart_dialog_message">Restart Plyzer to apply the language change.</string>
+    <string name="restart_now">Restart Now</string>
+    <string name="restart_later">Later</string>
+    <string name="pending_restart">Pending Restart</string>
+
+    <!-- Candidate Panel & Status -->
+    <string name="candidate_moves_title">Candidate Moves (Depth %1$d)</string>
+    <string name="candidate_title_white">Candidate moves for White (Depth %1$d)</string>
+    <string name="candidate_title_black">Candidate moves for Black (Depth %1$d)</string>
+    <string name="played_by_white">White played %1$s</string>
+    <string name="played_by_black">Black played %1$s</string>
+    <string name="your_move">Your move</string>
+    <string name="candidate_score_caption">Scores are from the side to move\'s view</string>
+    <string name="analyzing_status">analyzing…</string>
+    <string name="waiting_for_engine">Waiting for engine analysis…</string>
+    <string name="low_depth_warning">⚠️ Initial evaluation (low analysis depth).</string>
+    <string name="best_move_suggestion">💡 Best move that should have been played: %1$s</string>
+
+    <!-- Log Panel -->
+    <string name="log_panel_title">Stockfish UCI Log (%1$d lines)</string>
+    <string name="copy_log">Copy Log</string>
+    <string name="log_copy_button">Copy</string>
+    <string name="log_copied">Log copied to clipboard!</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_section_eval_player">Evaluation &amp; Player</string>
+    <string name="settings_player_rating">Player Rating: %1$d ELO</string>
+    <string name="settings_app_language">App Language</string>
+    <string name="settings_lang_english">English (Default)</string>
+    <string name="settings_lang_indonesian">Bahasa Indonesia</string>
+
+    <string name="settings_section_arrows_display">Candidate Arrows &amp; Display</string>
+    <string name="settings_multipv_count">Candidate Move Count (MultiPV): %1$d</string>
+    <string name="settings_max_arrows">Max Visible Arrows: %1$d</string>
+    <string name="settings_show_score_labels">Show Score Labels on Arrows</string>
+    <string name="settings_show_move_name_on_arrows">Show Move Name on Arrows</string>
+    <string name="settings_red_arrows_bad_moves">Red Arrow for Bad Moves</string>
+    <string name="settings_use_intro_video">Play Intro Video on Startup</string>
+    <string name="settings_score_explanation_note">Note: Candidate score shows position evaluation from the side to move\'s view (positive = advantage). The number in parentheses shows win chance lost vs best move.</string>
+    <string name="settings_arrow_color_preset">Arrow Color Preset</string>
+    <string name="settings_preset_classic">Classic</string>
+    <string name="settings_preset_green">Green</string>
+
+    <string name="settings_section_analysis_limits">Analysis Limits &amp; Filters</string>
+    <string name="settings_analysis_depth">Analysis Depth: %1$d</string>
+    <string name="settings_min_depth_arrows">Min Depth Before Arrows Show: %1$d</string>
+    <string name="settings_hide_worse_candidates">Hide Worse Candidates</string>
+    <string name="settings_hide_threshold">EP Loss Threshold (&gt; %1$.2f EP)</string>
+
+    <string name="settings_section_engine_performance">Stockfish Engine Performance</string>
+    <string name="settings_threads">Threads (CPU Cores): %1$d</string>
+    <string name="settings_hash_memory">Hash Memory: %1$d MB</string>
+
+    <!-- Move Evaluation Explanations -->
+    <string name="eval_exp_book">Opening: %1$s</string>
+    <string name="eval_exp_book_default">Standard opening move.</string>
+    <string name="eval_exp_brilliant">Brilliant piece sacrifice maintaining position strength!</string>
+    <string name="eval_exp_great_only">The only good move in this position!</string>
+    <string name="eval_exp_great_turning">Great move turning the game around!</string>
+    <string name="eval_exp_tricky_good">Good move with a trap!</string>
+    <string name="eval_exp_tricky_inaccuracy">Slightly inaccurate, but sets a trap!</string>
+    <string name="tricky_trap_sacrifice">Sacrifice trap (%1$s)</string>
+    <string name="tricky_trap_fork">Fork threat (%1$s)</string>
+    <string name="tricky_trap_mate">Mate threat (%1$s)</string>
+    <string name="eval_exp_missed_win">Missed Win Opportunity! %1$s should have been played.</string>
+    <string name="eval_exp_miss_general">Failed to capitalize on opponent\'s mistake.</string>
+    <string name="eval_exp_best">Best move according to the engine.</string>
+    <string name="eval_exp_excellent">Excellent move.</string>
+    <string name="eval_exp_good">Good move.</string>
+    <string name="eval_exp_inaccuracy">Inaccuracy (-%1$.2f EP).</string>
+    <string name="eval_exp_mistake">Mistake (-%1$.2f EP). Should be %1$s</string>
+    <string name="eval_exp_blunder">Blunder (-%1$.2f EP). Should be %1$s</string>
+    <!-- About & Reset Section -->
+    <string name="about_title">About Plyzer</string>
+    <string name="about_powered_by">Powered by Stockfish 19 (GPLv3)</string>
+    <string name="about_credits">Created by %1$s, %2$s &amp; %3$s</string>
+
+    <string name="reset_defaults">Reset to Defaults</string>
+    <string name="reset_defaults_title">Reset Settings</string>
+    <string name="reset_defaults_message">Are you sure you want to reset all settings to default values?</string>
+    <string name="reset_confirm">Reset</string>
+</resources>

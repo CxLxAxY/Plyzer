@@ -1,0 +1,13 @@
+# Keep rules for Plyzer
+
+# Keep chesslib models and Reflection classes
+-keep class com.github.bhlangonijr.chesslib.** { *; }
+-keep interface com.github.bhlangonijr.chesslib.** { *; }
+
+# Keep Plyzer engine, analysis, data, utils, and viewmodel classes
+-keep class com.danszzz.plyzer.engine.** { *; }
+-keep class com.danszzz.plyzer.analysis.** { *; }
+-keep class com.danszzz.plyzer.game.** { *; }
+-keep class com.danszzz.plyzer.data.** { *; }
+-keep class com.danszzz.plyzer.utils.** { *; }
+-keep class com.danszzz.plyzer.viewmodel.** { *; }

@@ -1,0 +1,21 @@
+D00	Queen's Pawn Game	1. d4 d5
+D00	Blackmar-Diemer Gambit	1. d4 d5 2. e4 dxe4 3. Nc3
+D01	Richter-Veresov Attack	1. d4 d5 2. Nc3 Nf6 3. Bg5
+D02	Queen's Pawn Game: London System	1. d4 d5 2. Nf3 Nf6 3. Bf4
+D04	Queen's Pawn Game: Colle System	1. d4 d5 2. Nf3 Nf6 3. e3
+D06	Queen's Gambit	1. d4 d5 2. c4
+D07	Queen's Gambit Declined: Chigorin Defense	1. d4 d5 2. c4 Nc6
+D08	Queen's Gambit Declined: Albin Countergambit	1. d4 d5 2. c4 e5
+D10	Slav Defense	1. d4 d5 2. c4 c6
+D15	Slav Defense: Three Knights Variation	1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3
+D20	Queen's Gambit Accepted	1. d4 d5 2. c4 dxc4
+D30	Queen's Gambit Declined	1. d4 d5 2. c4 e6
+D31	Queen's Gambit Declined: Semi-Slav Defense	1. d4 d5 2. c4 e6 3. Nc3 c6
+D35	Queen's Gambit Declined: Exchange Variation	1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5
+D37	Queen's Gambit Declined: Classical Variation	1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3
+D40	Semi-Tarrasch Defense	1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5
+D43	Semi-Slav Defense: Main Line	1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c6
+D70	Neo-Grünfeld Defense	1. d4 Nf6 2. c4 g6 3. f3 d5
+D80	Grünfeld Defense	1. d4 Nf6 2. c4 g6 3. Nc3 d5
+D85	Grünfeld Defense: Exchange Variation	1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5
+D90	Grünfeld Defense: Three Knights Variation	1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3

@@ -1,0 +1,32 @@
+C00	French Defense	1. e4 e6
+C01	French Defense: Exchange Variation	1. e4 e6 2. d4 d5 3. exd5 exd5
+C02	French Defense: Advance Variation	1. e4 e6 2. d4 d5 3. e5
+C03	French Defense: Tarrasch Variation	1. e4 e6 2. d4 d5 3. Nd2
+C10	French Defense: Paulsen Variation	1. e4 e6 2. d4 d5 3. Nc3 dxe4
+C11	French Defense: Steinitz Variation	1. e4 e6 2. d4 d5 3. Nc3 Nf6
+C20	Open Game	1. e4 e5
+C20	King's Pawn Game: Leonardis Variation	1. e4 e5 2. d3
+C20	King's Pawn Game: Wayward Queen Attack	1. e4 e5 2. Qh5
+C21	Center Game	1. e4 e5 2. d4 exd4
+C22	Center Game: Paulsen Attack	1. e4 e5 2. d4 exd4 3. Qxd4 Nc6
+C23	Bishop's Opening	1. e4 e5 2. Bc4
+C25	Vienna Game	1. e4 e5 2. Nc3
+C30	King's Gambit	1. e4 e5 2. f4
+C33	King's Gambit Accepted	1. e4 e5 2. f4 exf4
+C40	King's Knight Opening	1. e4 e5 2. Nf3
+C41	Philidor Defense	1. e4 e5 2. Nf3 d6
+C42	Petrov's Defense	1. e4 e5 2. Nf3 Nf6
+C44	King's Pawn Game: Maróczy Gambit	1. e4 e5 2. Nf3 Nc6 3. d4
+C45	Scotch Game	1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4
+C46	Three Knights Opening	1. e4 e5 2. Nf3 Nc6 3. Nc3
+C47	Four Knights Game	1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6
+C50	Italian Game	1. e4 e5 2. Nf3 Nc6 3. Bc4
+C51	Evans Gambit	1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4
+C53	Gioco Piano	1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3
+C55	Two Knights Defense	1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6
+C60	Ruy Lopez	1. e4 e5 2. Nf3 Nc6 3. Bb5
+C65	Ruy Lopez: Berlin Defense	1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6
+C68	Ruy Lopez: Exchange Variation	1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6
+C70	Ruy Lopez: Morphy Defense	1. e4 e5 2. Nf3 Nc6 3. Bb5 a6
+C80	Ruy Lopez: Open Variation	1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4
+C84	Ruy Lopez: Closed Variation	1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7

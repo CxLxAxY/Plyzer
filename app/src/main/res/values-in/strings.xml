@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plyzer</string>
+    <string name="settings_title">Pengaturan</string>
+
+    <!-- Animation Speed Settings -->
+    <string name="settings_piece_animation">Kecepatan Animasi Bidak</string>
+    <string name="anim_speed_off">Matikan (0s)</string>
+    <string name="anim_speed_fast">Cepat (0.6x)</string>
+    <string name="anim_speed_normal">Normal (1.0x)</string>
+    <string name="anim_speed_slow">Lambat (1.5x)</string>
+
+    <!-- Move Label Names -->
+    <string name="label_book">Book</string>
+    <string name="label_brilliant">Brilliant</string>
+    <string name="label_great">Great Move</string>
+    <string name="label_tricky">Tricky</string>
+    <string name="label_best">Best Move</string>
+    <string name="label_excellent">Excellent</string>
+    <string name="label_good">Good</string>
+    <string name="label_inaccuracy">Inaccuracy</string>
+    <string name="label_mistake">Mistake</string>
+    <string name="label_blunder">Blunder</string>
+    <string name="label_miss">Miss</string>
+
+    <!-- Navigation & Menu Actions -->
+    <string name="action_undo">Batalkan Langkah</string>
+    <string name="action_flip">Putar Papan</string>
+    <string name="action_new_game">Game Baru</string>
+    <string name="action_copy_fen">Salin FEN</string>
+    <string name="action_copy_pgn">Salin PGN</string>
+    <string name="action_paste_fen">Tempel FEN</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_show_better_move">Tampilkan Langkah Lebih Baik</string>
+
+    <!-- Dialogs & Notifications -->
+    <string name="fen_copied">FEN disalin ke clipboard!</string>
+    <string name="pgn_copied">PGN disalin ke clipboard!</string>
+    <string name="fen_pasted_success">Posisi FEN berhasil dimuat.</string>
+    <string name="fen_invalid_format">Format FEN tidak valid.</string>
+    <string name="new_game_started">Game baru dimulai.</string>
+    <string name="engine_error_title">Kesalahan Engine Stockfish</string>
+    <string name="retry_engine">Coba Lagi Engine</string>
+    <string name="promotion_dialog_title">Pilih Bidak Promosi</string>
+    <string name="paste_fen_dialog_title">Tempel Posisi FEN</string>
+    <string name="paste_fen_hint">Masukkan string FEN 6-field…</string>
+    <string name="cancel">Batal</string>
+    <string name="paste">Tempel</string>
+    <string name="restart_dialog_title">Diperlukan Restart</string>
+    <string name="restart_dialog_message">Mulai ulang Plyzer untuk menerapkan perubahan bahasa.</string>
+    <string name="restart_now">Mulai Ulang Sekarang</string>
+    <string name="restart_later">Nanti</string>
+    <string name="pending_restart">Menunggu Restart</string>
+
+    <!-- Candidate Panel & Status -->
+    <string name="candidate_moves_title">Kandidat Langkah (Depth %1$d)</string>
+    <string name="candidate_title_white">Kandidat langkah untuk Putih (Depth %1$d)</string>
+    <string name="candidate_title_black">Kandidat langkah untuk Hitam (Depth %1$d)</string>
+    <string name="played_by_white">Putih memainkan %1$s</string>
+    <string name="played_by_black">Hitam memainkan %1$s</string>
+    <string name="your_move">Langkah Anda</string>
+    <string name="candidate_score_caption">Skor dari sudut pandang pihak yang jalan</string>
+    <string name="analyzing_status">menganalisis…</string>
+    <string name="waiting_for_engine">Menunggu analisis engine…</string>
+    <string name="low_depth_warning">⚠️ Penilaian awal (kedalaman analisis rendah).</string>
+    <string name="best_move_suggestion">💡 Langkah terbaik yang seharusnya dimainkan: %1$s</string>
+
+    <!-- Log Panel -->
+    <string name="log_panel_title">Log Stockfish UCI (%1$d baris)</string>
+    <string name="copy_log">Salin Log</string>
+    <string name="log_copy_button">Salin</string>
+    <string name="log_copied">Log berhasil disalin!</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_section_eval_player">Evaluasi &amp; Pemain</string>
+    <string name="settings_player_rating">Rating Pemain: %1$d ELO</string>
+    <string name="settings_app_language">Bahasa Aplikasi</string>
+    <string name="settings_lang_english">English (Bawaan)</string>
+    <string name="settings_lang_indonesian">Bahasa Indonesia</string>
+
+    <string name="settings_section_arrows_display">Panah Kandidat &amp; Tampilan</string>
+    <string name="settings_multipv_count">Jumlah Kandidat Langkah (MultiPV): %1$d</string>
+    <string name="settings_max_arrows">Jumlah Panah Tampil: %1$d</string>
+    <string name="settings_show_score_labels">Tampilkan Label Skor pada Panah</string>
+    <string name="settings_show_move_name_on_arrows">Tampilkan Nama Langkah pada Panah</string>
+    <string name="settings_red_arrows_bad_moves">Panah Merah untuk Langkah Buruk</string>
+    <string name="settings_use_intro_video">Putar Video Intro saat Startup</string>
+    <string name="settings_score_explanation_note">Catatan: Skor kandidat menunjukkan evaluasi posisi dari sudut pandang pihak yang jalan (positif = unggul). Angka dalam kurung menunjukkan peluang menang yang hilang dibanding langkah terbaik.</string>
+    <string name="settings_arrow_color_preset">Preset Warna Panah</string>
+    <string name="settings_preset_classic">Klasik</string>
+    <string name="settings_preset_green">Hijau</string>
+
+    <string name="settings_section_analysis_limits">Batas &amp; Filter Analisis</string>
+    <string name="settings_analysis_depth">Kedalaman Analisis (Depth): %1$d</string>
+    <string name="settings_min_depth_arrows">Kedalaman Minimal Sebelum Panah Tampil: %1$d</string>
+    <string name="settings_hide_worse_candidates">Sembunyikan Kandidat Buruk</string>
+    <string name="settings_hide_threshold">Ambang Batas Loss (&gt; %1$.2f EP)</string>
+
+    <string name="settings_section_engine_performance">Performa Engine Stockfish</string>
+    <string name="settings_threads">Threads (Core CPU): %1$d</string>
+    <string name="settings_hash_memory">Memori Hash: %1$d MB</string>
+
+    <!-- Move Evaluation Explanations -->
+    <string name="eval_exp_book">Pembukaan: %1$s</string>
+    <string name="eval_exp_book_default">Langkah pembukaan standar.</string>
+    <string name="eval_exp_brilliant">Pengorbanan perwira cemerlang yang mempertahankan keunggulan!</string>
+    <string name="eval_exp_great_only">Satu-satunya langkah terbaik dalam posisi ini!</string>
+    <string name="eval_exp_great_turning">Langkah hebat yang membalikkan keadaan!</string>
+    <string name="eval_exp_tricky_good">Langkah bagus dengan jebakan!</string>
+    <string name="eval_exp_tricky_inaccuracy">Agak kurang akurat, tetapi memasang jebakan!</string>
+    <string name="tricky_trap_sacrifice">Jebakan pengorbanan (%1$s)</string>
+    <string name="tricky_trap_fork">Ancaman garpu (%1$s)</string>
+    <string name="tricky_trap_mate">Ancaman skakmat (%1$s)</string>
+    <string name="eval_exp_missed_win">Peluang Kemenangan Terlewat! %1$s seharusnya dimainkan.</string>
+    <string name="eval_exp_miss_general">Gagal memanfaatkan kesalahan lawan.</string>
+    <string name="eval_exp_best">Langkah terbaik menurut engine.</string>
+    <string name="eval_exp_excellent">Langkah sangat bagus.</string>
+    <string name="eval_exp_good">Langkah bagus.</string>
+    <string name="eval_exp_inaccuracy">Kurang akurat (-%1$.2f EP).</string>
+    <string name="eval_exp_mistake">Kesalahan (-%1$.2f EP). Seharusnya %1$s</string>
+    <string name="eval_exp_blunder">Blunder (-%1$.2f EP). Seharusnya %1$s</string>
+    <!-- About & Reset Section -->
+    <string name="about_title">Tentang Plyzer</string>
+    <string name="about_powered_by">Ditenagai oleh Stockfish 19 (GPLv3)</string>
+    <string name="about_credits">Dibuat oleh %1$s, %2$s &amp; %3$s</string>
+
+    <string name="reset_defaults">Reset ke Bawaan</string>
+    <string name="reset_defaults_title">Reset Pengaturan</string>
+    <string name="reset_defaults_message">Apakah Anda yakin ingin mengembalikan semua pengaturan ke nilai bawaan?</string>
+    <string name="reset_confirm">Reset</string>
+</resources>

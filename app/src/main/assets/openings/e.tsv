@@ -1,0 +1,15 @@
+E00	Queen's Pawn Game: Catalan Opening	1. d4 Nf6 2. c4 e6 3. g3
+E01	Catalan Opening: Closed	1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2
+E10	Queen's Pawn Game: Blumenfeld Countergambit	1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. d5 b5
+E11	Bogo-Indian Defense	1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+
+E12	Queen's Indian Defense	1. d4 Nf6 2. c4 e6 3. Nf3 b6
+E20	Nimzo-Indian Defense	1. d4 Nf6 2. c4 e6 3. Nc3 Bb4
+E32	Nimzo-Indian Defense: Classical Variation	1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2
+E40	Nimzo-Indian Defense: Rubinstein Variation	1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3
+E60	King's Indian Defense	1. d4 Nf6 2. c4 g6
+E61	King's Indian Defense: 3. Nc3	1. d4 Nf6 2. c4 g6 3. Nc3
+E62	King's Indian Defense: Fianchetto Variation	1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 O-O 5. Nf3 d6 6. O-O
+E70	King's Indian Defense: Accelerated System	1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4
+E76	King's Indian Defense: Four Pawns Attack	1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4
+E80	King's Indian Defense: Sämisch Variation	1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3
+E90	King's Indian Defense: Mar del Plata Variation	1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5
